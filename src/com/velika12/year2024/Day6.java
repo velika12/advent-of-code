@@ -1,5 +1,7 @@
 package com.velika12.year2024;
 
+import com.velika12.utils.Point;
+
 import java.io.File;
 import java.io.FileNotFoundException;
 import java.util.ArrayList;
@@ -204,7 +206,7 @@ public class Day6 {
     }
 }
 
-record Point(int x, int y, char c) {}
+
 
 class Guard {
     Point point;
